@@ -17,7 +17,7 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 70px;
+    height: 100px;
     padding: 0 40px;
     position: fixed;
     width: 100%;
@@ -27,6 +27,7 @@ header{
 }
 header .logo{
     color: var(--text-main);
+    align-self: flex-start;
 }   
 .nav-bar ul{
     display: flex;
@@ -48,12 +49,15 @@ header .logo{
 }
 /* Hero section */
 .hero-section{
-    min-height: calc(100vh - 70px);
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    padding: 8rem 5% 4rem;
+    min-height: calc(100vh);
+    display: flex;
+    flex-direction: column;
+    padding: 8.5rem 5% 4rem;
     gap: 4rem;
+    background-color: var(--bg-main);
+    background-image: url('../images/hero-background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
     background-color: var(--bg-main);
 }
 .hero-section .hero-content h1{
@@ -69,11 +73,17 @@ header .logo{
     font-size: 1.5rem;
     color: var(--text-main);
 }
-.hero-section .hero-img img{
+/* .hero-section .hero-img img{
     width: 100%;
 }
 .hero-section .hero-img img:hover{
     transform: scale(1.2);
     transition: transfomr 0.3s ease;
 
-}
+} */
+ .hero-btn button{
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    background-color: var(--text-secondary);
+ }
