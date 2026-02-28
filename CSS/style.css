@@ -3,19 +3,16 @@
     margin: 0;
     padding: 0;
 }
+/* Nav Bar */
 header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     height: 70px;
-
     padding: 0 40px;
-
     position: sticky;
     top:0;
     z-index: 1000;
-
     background-color: #333;
 }
 header .logo{
@@ -36,3 +33,17 @@ header .logo{
     height: 55px;
     width: auto;
 }
+/* Hero section */
+.hero-section{
+    min-height: calc(100vh - 70px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 8rem 5% 4rem;
+    gap: 4rem;
+}
+.hero-section .hero-img img{
+    width: 100%;
+}
+
+
