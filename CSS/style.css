@@ -19,14 +19,14 @@ header{
     align-items: center;
     height: 70px;
     padding: 0 40px;
-    position: sticky;
+    position: fixed;
     top:0;
     z-index: 1000;
     background-color: #1f1f1f;
 }
 header .logo{
     color: var(--text-main);
-}
+}   
 .nav-bar ul{
     display: flex;
     justify-content: space-around;
