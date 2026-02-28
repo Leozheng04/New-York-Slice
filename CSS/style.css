@@ -20,6 +20,7 @@ header{
     height: 70px;
     padding: 0 40px;
     position: fixed;
+    width: 100%;
     top:0;
     z-index: 1000;
     background-color: #1f1f1f;
