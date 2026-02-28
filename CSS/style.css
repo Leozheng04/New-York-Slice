@@ -59,6 +59,7 @@ header .logo{
     background-size: cover;
     background-repeat: no-repeat;
     background-color: var(--bg-main);
+    position: relative;
 }
 .hero-section .hero-content h1{
     font-size: 3rem;
@@ -86,4 +87,40 @@ header .logo{
     font-size: 1.5rem;
     border-radius: 10px;
     background-color: var(--text-secondary);
+    border: none;
+ }
+ .hero-btn button:hover{
+    background-color: var(--primary-red);
+    color: var(--text-main);
+    transition: background-color 0.3s ease, color 0.3s ease;
+ }
+ /* scroll arrow */
+ .hero-section .scroll-down-arrow{
+    position: absolute;
+    color: var(--text-main);
+
+    left: 55%;
+    bottom: 1.2rem;
+    transform : translateX(-50%);
+ }
+.hero-section .scroll-down-arrow img{
+    width: 100px;
+    height: auto;
+    color: var(--text-main);
+    animation: bounce 2s infinite;
+    transition: animation 0.3s ease;
+}
+@keyframes bounce{
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50%      { transform: translateX(-50%) translateY(10px); }
+}
+ /* Gallery section */
+ .gallery-section{
+    min-height: 100vh;
+    background-color: var(--bg-section);
+ }
+ /* About section */
+ .about-section{
+    min-height: 100vh;
+    background-color: var(--bg-section);
  }
