@@ -34,7 +34,7 @@ header .logo{
     justify-content: space-around;
     gap: 20px;
     list-style: none;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
 }
 .nav-bar li a{
     text-decoration: none;
@@ -72,6 +72,7 @@ header .logo{
 }
 .side-bar li a{
     width: 100%;
+    font-size: 2rem;
 }
 /* Hero section */
 .hero-section{
@@ -86,6 +87,7 @@ header .logo{
     background-repeat: no-repeat;
     background-color: var(--bg-main);
     position: relative;
+    justify-content: center;
 }
 .hero-section .hero-content h1{
     font-size: 3rem;
