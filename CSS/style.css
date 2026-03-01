@@ -152,3 +152,34 @@ header .logo{
     padding: 2rem;
     background-color: var(--bg-section);
  }
+.mobile-only{
+    display: none;
+}
+/* For mobile devices */
+/* Ipad and tablet */
+@media (max-width: 1024px){
+    header{
+        padding-left: 0;
+    }
+    header .logo img{
+        height: 100px;
+    }
+    .hero-section{
+        align-items: center;
+        justify-content: center;
+        background-image: url('../images/hero-background-mobile.png');
+    }
+    .desktop-only{
+        display: none;
+    }
+    .mobile-only{
+        display: block;
+    }
+
+}
+/* modern phones */
+@media (max-width: 768px){
+    .side-bar{
+        width: 100%;
+    }
+}

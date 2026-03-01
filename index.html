@@ -30,11 +30,11 @@
                 <li><a href = "contact.html">Contact</a></li>
             </ul>
             <ul class="nav-links">
-                <li><a href = "#">Home</a></li>
-                <li><a href = "menu.html">Menu</a></li>
-                <li><a href = "about.html">About</a></li>
-                <li><a href = "contact.html">Contact</a></li>
-                <li onclick = "showSideBar()">
+                <li class = "desktop-only"><a href = "#">Home</a></li>
+                <li class = "desktop-only"><a href = "menu.html">Menu</a></li>
+                <li class = "desktop-only"><a href = "about.html">About</a></li>
+                <li class = "desktop-only"><a href = "contact.html">Contact</a></li>
+                <li class = "mobile-only" onclick = "showSideBar()">
                     <a href = "#" onclick="event.preventDefault()" >
                         <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
                     </a>
@@ -57,7 +57,7 @@
             <button>View Gallery</button>
         </div>
         <!-- scroll down arrow -->
-        <a href="#gallery-section" class="scroll-down-arrow">
+        <a href="#gallery-section" class="scroll-down-arrow desktop-only">
             <img src="images/scroll-down-svgrepo-com.png" alt="scroll down arrow">
         </a>
     </section>
