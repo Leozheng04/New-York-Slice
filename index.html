@@ -18,11 +18,27 @@
             <img src="images/logo.png" alt="logo">
         </a>
         <nav class ="nav-bar">
-            <ul>
+            <ul class = "side-bar">
+                <li onclick = "hideSideBar()">
+                    <a href = "#" onclick="event.preventDefault()">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
+                    </a>
+                </li>
                 <li><a href = "#">Home</a></li>
                 <li><a href = "menu.html">Menu</a></li>
                 <li><a href = "about.html">About</a></li>
                 <li><a href = "contact.html">Contact</a></li>
+            </ul>
+            <ul class="nav-links">
+                <li><a href = "#">Home</a></li>
+                <li><a href = "menu.html">Menu</a></li>
+                <li><a href = "about.html">About</a></li>
+                <li><a href = "contact.html">Contact</a></li>
+                <li onclick = "showSideBar()">
+                    <a href = "#" onclick="event.preventDefault()" >
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+                    </a>
+                </li>
             </ul>
         </nav>
     </header>
@@ -47,6 +63,7 @@
     </section>
     <!-- Gallery section -->
     <section class="gallery-section" id = "gallery-section">
+        <h1>Photo Gallery</h1>
 
     </section>
     <!-- About section -->
@@ -56,5 +73,14 @@
     <footer>
 
     </footer>
+    <script>
+        const sideBar = document.querySelector(".side-bar");
+        function showSideBar(){
+            sideBar.style.display = "flex";
+        }
+        function hideSideBar(){
+            sideBar.style.display = "none";
+        }
+    </script>
 </body>
 </html>

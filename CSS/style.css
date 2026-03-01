@@ -29,13 +29,14 @@ header .logo{
     color: var(--text-main);
     align-self: flex-start;
 }   
-.nav-bar ul{
+.nav-bar .nav-links{
     display: flex;
     justify-content: space-around;
     gap: 20px;
     list-style: none;
+    font-size: 1.5rem;
 }
-.nav-bar ul a{
+.nav-bar li a{
     text-decoration: none;
     color: var(--text-secondary);
 }
@@ -46,6 +47,31 @@ header .logo{
     display: block;
     height: 70px;
     width: auto;
+}
+/* Side Bar */
+.side-bar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    background: rgba(26, 26, 26, 0.8);
+    z-index: 1001;
+    font-size: 1.5rem; 
+    list-style: none; 
+
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    row-gap: 1rem;
+    padding: 30px 40px 20px;
+}
+.side-bar li{
+    width: 100%;
+}
+.side-bar li a{
+    width: 100%;
 }
 /* Hero section */
 .hero-section{
@@ -118,9 +144,11 @@ header .logo{
  .gallery-section{
     min-height: 100vh;
     background-color: var(--bg-section);
+    color: var(--text-secondary);
  }
  /* About section */
  .about-section{
     min-height: 100vh;
+    padding: 2rem;
     background-color: var(--bg-section);
  }
