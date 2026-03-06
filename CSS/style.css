@@ -32,7 +32,7 @@ header .logo{
 .nav-bar .nav-links{
     display: flex;
     justify-content: space-around;
-    gap: 20px;
+    gap: 14px;
     list-style: none;
     font-size: 1.2rem;
 }
@@ -147,7 +147,74 @@ header .logo{
     min-height: 100vh;
     background-color: var(--bg-section);
     color: var(--text-secondary);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    scroll-margin-top: 50px;
  }
+ #gallery-title{
+    position: absolute;
+    top: 80px;
+    left: 45%;
+ }
+ .slider{
+    position: relative;
+    width: 50%;
+    overflow: hidden;
+ }
+ .slider .images{
+    display: flex;
+    width: 100%;
+ }
+ .slider .images img{
+    height: 60vh;
+    width: 100%;
+    flex-shrink: 0;
+    flex-grow: 0;
+    transition: all 0.15s ease;
+ }
+ .slider .images input{
+    display: none;
+ }
+ .slider .dots{
+    display: flex;
+    justify-content: center;
+    margin: 5px;
+ }
+ .slider .dots label{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    border: 2px solid white;
+    cursor: pointer;
+
+    transition: all 0.15s ease;
+    margin: 8px
+ }
+ .slider .dots label:hover{
+    background-color: white;
+ }
+ #img1:checked ~ .m1{
+    margin-left: 0;
+}
+#img2:checked ~ .m1{
+    margin-left: -100%;
+}
+#img3:checked ~ .m1{
+    margin-left: -200%;
+}
+#img4:checked ~ .m1{
+    margin-left: -300%;
+}
+#img5:checked ~ .m1{
+    margin-left: -400%;
+}
+#img6:checked ~ .m1{
+    margin-left: -500%;
+}
  /* About section */
  .about-section{
     min-height: 100vh;
