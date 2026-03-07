@@ -220,10 +220,21 @@ header .logo{
     min-height: 100vh;
     padding: 2rem;
     background-color: var(--bg-section);
+    line-height: 2.5rem;
+    color: var(--text-secondary);
+    font-size: 1.2rem;
+    align-items: center;
+ }
+ .about-section p{
+    margin-top: 1rem;
+ }
+ .about-section #about-title{
+    margin-bottom: 1rem;
  }
 .mobile-only{
     display: none;
 }
+
 /* For mobile devices */
 /* Ipad and tablet */
 @media (max-width: 1024px){
