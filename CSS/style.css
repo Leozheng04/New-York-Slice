@@ -155,10 +155,12 @@ header .logo{
     position: relative;
     scroll-margin-top: 50px;
  }
- #gallery-title{
-    position: absolute;
-    top: 80px;
-    left: 45%;
+ .gallery-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 2rem;
  }
  .slider{
     position: relative;
@@ -254,6 +256,14 @@ header .logo{
     }
     .mobile-only{
         display: block;
+    }
+    /* For slider */
+    .slider {
+        width: 90%;
+    }
+
+    .slider .images img {
+        height: 50vh;
     }
 
 }
