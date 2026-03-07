@@ -26,13 +26,13 @@
                 </li>
                 <li><a href = "#">Home</a></li>
                 <li><a href = "menu.html">Menu</a></li>
-                <li><a href = "about.html">About</a></li>
+                <li><a href = "#about">About</a></li>
                 <li><a href = "contact.html">Contact</a></li>
             </ul>
             <ul class="nav-links">
                 <li class = "desktop-only"><a href = "#">Home</a></li>
                 <li class = "desktop-only"><a href = "menu.html">Menu</a></li>
-                <li class = "desktop-only"><a href = "about.html">About</a></li>
+                <li class = "desktop-only"><a href = "#about">About</a></li>
                 <li class = "desktop-only"><a href = "contact.html">Contact</a></li>
                 <li class = "mobile-only" onclick = "showSideBar()">
                     <a href = "#" onclick="event.preventDefault()" >
@@ -91,7 +91,7 @@
 
     </section>
     <!-- About section -->
-     <section class="about-section">
+     <section class="about-section" id = "about">
         <h1 id = "about-title"> About Us</h1>
         <p>
             At New York Slice, we think that outstanding pizza is more than simply food; 
@@ -113,6 +113,54 @@
 
      </section>
     <footer>
+        <div class="logo">
+            <h1>NY.SLICE</h1>
+            <br>
+        </div>
+        <div class="row">
+            <!-- business hours col for footer -->
+            <div class="col">
+                <h2 class = "footer-title" id = "business-hour" >Hours</h2>
+                <p class = "date footer-p">Monday: Closed </p>
+                <p class = "date footer-p">Tuesday: 11:00 am - 08:00 pm</p>
+                <p class = "date footer-p">Wednesday: 11:00 am - 08:00 pm </p>
+                <p class = "date footer-p">Thursday: 11:00 am - 08:00 pm</p>
+                <p class = "date footer-p">Friday: 11:00 am - 08:00 pm</p>
+                <p class = "date footer-p">Saturday: 11:00 am - 08:00 pm</p>
+                <p class = "date footer-p">Sunday: 11:00 am - 07:00 pm</p>
+            </div>
+            <!-- location col for footer -->
+            <div class="col">
+                <h2 class = "footer-title" id = "location-title">Location</h2>  
+                <p class ="footer-p">123 Broadway</p>
+                <p class ="footer-p">New York, NY 10001</p>
+                <br>
+                <p class = "email footer-p">NewYorkSlice129@gmail.com</p>
+                <p class ="phone-number footer-p">(212) 555 - 4444</p>
+            </div>
+            <!-- links col for footer -->
+            <div class="col">
+                <h2 class = "footer-title" id = "links-title">Links</h2>
+                <ul>
+                    <li><a href = "#">Home</a></li>
+                    <li><a href = "menu.html">Menu</a></li>
+                    <li><a href = "#about">About</a></li>
+                    <li><a href = "contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <!-- news letter col for footer -->
+            <div class="col">
+                <h2 class = "footer-title">NewsLetter</h2>
+                <input type="text" placeholder="Enter your email">
+                <div class ="social-links-wrapper">
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                </div>
+            </div>
+
+        </div>
 
     </footer>
     <script>

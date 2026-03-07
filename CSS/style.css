@@ -2,6 +2,12 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+}
+
+h1, h2, h3, .restaurant-name{
     font-family: 'Anton', sans-serif;
 }
 :root {
@@ -11,6 +17,14 @@
     --primary-red-hover: #C00500;
     --text-main: #FFFFFF;
     --text-secondary: #CCCCCC;
+}
+#gallery-title,
+#about-title{
+    font-size: 2.4rem;
+}
+li a{
+    text-decoration: none;
+    color: var(--text-secondary);
 }
 /* Nav Bar */
 header{
@@ -35,10 +49,6 @@ header .logo{
     gap: 14px;
     list-style: none;
     font-size: 1.2rem;
-}
-.nav-bar li a{
-    text-decoration: none;
-    color: var(--text-secondary);
 }
 .nav-bar ul a:hover{
     color: var(--primary-red);
@@ -155,6 +165,7 @@ header .logo{
     position: relative;
     scroll-margin-top: 50px;
  }
+
  .gallery-wrapper{
     display: flex;
     flex-direction: column;
@@ -226,6 +237,8 @@ header .logo{
     color: var(--text-secondary);
     font-size: 1.2rem;
     align-items: center;
+
+    scroll-margin-top: 80px;
  }
  .about-section p{
     margin-top: 1rem;
@@ -236,7 +249,28 @@ header .logo{
 .mobile-only{
     display: none;
 }
+/* footer */
+footer{
+    width: 100%;
+    background-color: var(--bg-main);
+    color: var(--text-main);
 
+    padding:6rem;
+}
+footer .row{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+footer .footer-title{
+    margin-bottom: 1rem;
+}
+footer li{
+    list-style: none;
+    margin-bottom: 10px;
+}
+footer .footer-p{
+    margin-bottom: 10px;
+}
 /* For mobile devices */
 /* Ipad and tablet */
 @media (max-width: 1024px){
@@ -265,11 +299,26 @@ header .logo{
     .slider .images img {
         height: 50vh;
     }
-
+    /* mobile footer */
+    footer .row{
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px 40px;
+    }
 }
 /* modern phones */
 @media (max-width: 768px){
     .side-bar{
         width: 100%;
+    }
+    .slider .images img {
+        height: 35vh;
+    }
+    /* footer */
+    footer .row{
+        grid-template-columns: repeat(1, 1fr);
+        padding: 30px 40px;
+    }
+    footer {
+        padding: 2.5rem;
     }
 }
