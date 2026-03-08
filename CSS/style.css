@@ -112,14 +112,6 @@ header .logo{
     font-size: 1.5rem;
     color: var(--text-main);
 }
-/* .hero-section .hero-img img{
-    width: 100%;
-}
-.hero-section .hero-img img:hover{
-    transform: scale(1.2);
-    transition: transfomr 0.3s ease;
-
-} */
  .hero-btn button{
     padding: 1rem 2rem;
     font-size: 1.5rem;
@@ -137,16 +129,15 @@ header .logo{
     position: absolute;
     color: var(--text-main);
 
-    left: 55%;
+    left: 50%;
     bottom: 1.2rem;
     transform : translateX(-50%);
- }
-.hero-section .scroll-down-arrow img{
-    width: 100px;
-    height: auto;
     color: var(--text-main);
+    font-size: 3rem;
+ }
+.hero-section .scroll-down-arrow i{
+    display: inline-block;
     animation: bounce 2s infinite;
-    transition: animation 0.3s ease;
 }
 @keyframes bounce{
   0%, 100% { transform: translateX(-50%) translateY(0); }
@@ -271,6 +262,7 @@ footer li{
 }
 footer .footer-p{
     margin-bottom: 10px;
+    color: var(--text-secondary);
 }
 footer form{
     padding-bottom: 15px;
