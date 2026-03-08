@@ -132,7 +132,7 @@ header .logo{
     left: 50%;
     bottom: 1.2rem;
     transform : translateX(-50%);
-    color: var(--text-main);
+    color: var(--text-secondary);
     font-size: 3rem;
  }
 .hero-section .scroll-down-arrow i{
