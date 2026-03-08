@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/menu.css">
+    <link rel="icon" type ="image/png" href="images/favicon.png">
+</head>
+<body>
+    <!-- Nav Bar -->
+    <header>
+        <a href="#" class="logo">
+            <img src="images/logo.png" alt="logo">
+        </a>
+        <nav class ="nav-bar">
+            <ul class = "side-bar">
+                <li onclick = "hideSideBar()">
+                    <a href = "#" onclick="event.preventDefault()">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
+                    </a>
+                </li>
+                <li><a href = "index.html">Home</a></li>
+                <li><a href = "menu.html">Menu</a></li>
+                <li><a href = "index.html#about">About</a></li>
+                <li><a href = "contact.html">Contact</a></li>
+            </ul>
+            <ul class="nav-links">
+                <li class = "desktop-only"><a href = "index.html">Home</a></li>
+                <li class = "desktop-only"><a href = "menu.html">Menu</a></li>
+                <li class = "desktop-only"><a href = "index.html#about">About</a></li>
+                <li class = "desktop-only"><a href = "contact.html">Contact</a></li>
+                <li class = "mobile-only" onclick = "showSideBar()">
+                    <a href = "#" onclick="event.preventDefault()" >
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <script>
+        const sideBar = document.querySelector(".side-bar");
+        function showSideBar(){
+            sideBar.style.display = "flex";
+        }
+        function hideSideBar(){
+            sideBar.style.display = "none";
+        }
+    </script>
+</body>
+</html>
