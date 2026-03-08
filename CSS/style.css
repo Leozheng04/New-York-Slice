@@ -120,8 +120,9 @@ header .logo{
     border: none;
  }
  .hero-btn button:hover{
-    background-color: var(--primary-red);
+    background-color: var(--primary-red-hover);
     color: var(--text-main);
+    transform: translateY(-2px);
     transition: background-color 0.3s ease, color 0.3s ease;
  }
  /* scroll arrow */
