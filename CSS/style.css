@@ -18,9 +18,21 @@ h1, h2, h3, .restaurant-name{
     --text-main: #FFFFFF;
     --text-secondary: #CCCCCC;
 }
-#gallery-title,
+#gallery-title{
+    font-size: 2.6rem;
+    color: var(--text-main);
+    margin-bottom: 0.5rem;
+}
+.gallery-subtitle{
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    max-width: 700px;
+    line-height: 1.7;
+    margin-top: -0.5rem;
+}
 #about-title{
     font-size: 2.4rem;
+
 }
 li a{
     text-decoration: none;
@@ -32,12 +44,14 @@ header{
     justify-content: space-between;
     align-items: center;
     height: 100px;
-    padding: 0 40px;
+    padding: 0 60px;
     position: fixed;
     width: 100%;
     top:0;
     z-index: 1000;
     background-color: #1f1f1f;
+
+    border-bottom: 1px solid #2a2a2a;
 }
 header .logo{
     color: var(--text-main);
@@ -46,10 +60,11 @@ header .logo{
 .nav-bar .nav-links{
     display: flex;
     justify-content: space-around;
-    gap: 14px;
+    gap: 32px;
     list-style: none;
     font-size: 1.2rem;
 }
+
 .nav-bar ul a:hover{
     color: var(--primary-red);
 }
@@ -57,6 +72,9 @@ header .logo{
     display: block;
     height: 70px;
     width: auto;
+}
+.nav-bar ul a{
+    transition: color 0.2s ease;
 }
 /* Side Bar */
 .side-bar{
@@ -86,13 +104,13 @@ header .logo{
 }
 /* Hero section */
 .hero-section{
-    min-height: calc(100vh);
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     padding: 8.5rem 5% 4rem;
-    gap: 4rem;
+    gap: 2rem;
     background-color: var(--bg-main);
-    background-image: url('../images/hero-background.jpg');
+    background-image: linear-gradient(to right, rgba(0,0,0,0.82), rgba(0,0,0,0.45), rgba(0,0,0,0.18)),url('../images/hero-background.jpg');
     background-size: cover;
     background-repeat: no-repeat;
     background-color: var(--bg-main);
@@ -149,6 +167,7 @@ header .logo{
     min-height: 100vh;
     background-color: var(--bg-section);
     color: var(--text-secondary);
+    padding: 6rem 5%;
 
     display: flex;
     justify-content: center;
@@ -159,6 +178,8 @@ header .logo{
  }
 
  .gallery-wrapper{
+    width: 100%;
+    max-width: 1200px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -167,8 +188,10 @@ header .logo{
  }
  .slider{
     position: relative;
-    width: 50%;
+    width: 100%;
+    max-width: 900px;
     overflow: hidden;
+    border-radius: 16px;
  }
  .slider .images{
     display: flex;
@@ -179,6 +202,8 @@ header .logo{
     width: 100%;
     flex-shrink: 0;
     flex-grow: 0;
+    object-fit: cover;
+    border-radius: 1rem;
     transition: all 0.15s ease;
  }
  .slider .images input{
@@ -187,20 +212,22 @@ header .logo{
  .slider .dots{
     display: flex;
     justify-content: center;
-    margin: 5px;
+    gap: 12px;
+    margin-top: 1.5rem;
  }
  .slider .dots label{
-    height: 20px;
-    width: 20px;
+    height: 14px;
+    width: 14px;
     border-radius: 50%;
-    border: 2px solid white;
+    border: 2px solid var(--text-main);
     cursor: pointer;
 
     transition: all 0.15s ease;
-    margin: 8px
+    margin: 8px;
  }
  .slider .dots label:hover{
-    background-color: white;
+    background-color: var(--text-main);
+    transform: scale(1.5);
  }
  #img1:checked ~ .m1{
     margin-left: 0;
@@ -223,21 +250,38 @@ header .logo{
  /* About section */
  .about-section{
     min-height: 100vh;
-    padding: 2rem;
+    padding: 6rem 5%;
     background-color: var(--bg-section);
-    line-height: 2.5rem;
     color: var(--text-secondary);
-    font-size: 1.2rem;
     align-items: center;
-
+    justify-content: center;
     scroll-margin-top: 80px;
  }
  .about-section p{
-    margin-top: 1rem;
+    font-size: 1.1rem;
+    line-height: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: left;
+ }
+ .about-divider{
+    width: 10%;
+    height: 4px;
+    background-color: var(--primary-red);
+    margin: 0 auto 2rem;
+    border-radius: 999px;
+
  }
  .about-section #about-title{
-    margin-bottom: 1rem;
+    font-size: 2.6rem;
+    color: var(--text-main);
+    margin-bottom: 1.5rem;
+    text-align: center;
  }
+.about-wrapper{
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
 .mobile-only{
     display: none;
 }
@@ -326,7 +370,10 @@ footer .copy-right{
     .hero-section{
         align-items: center;
         justify-content: center;
-        background-image: url('../images/hero-background-mobile.png');
+        background-image: linear-gradient(to right, rgba(0,0,0,0.82), rgba(0,0,0,0.45), rgba(0,0,0,0.18)),url('../images/hero-background-mobile.png');
+    }
+    .about-divider{
+        width: 15%;
     }
     .desktop-only{
         display: none;
@@ -335,10 +382,6 @@ footer .copy-right{
         display: block;
     }
     /* For slider */
-    .slider {
-        width: 90%;
-    }
-
     .slider .images img {
         height: 50vh;
     }
