@@ -14,18 +14,3 @@ body{
     justify-content: center;
     padding-top: 100px;
 }
-
-.menu-container{
-    max-width: 950px;
-    background-color: white;
-    margin: 0 auto;
-    height: 100vh;
-    padding: 1.2rem;
-    border-radius: 10px;
-}
-.menu-title{
-    color: black;
-    text-align: center;
-    font-size: 3rem;
-    margin-bottom: 1.9rem;
-}

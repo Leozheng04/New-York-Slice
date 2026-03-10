@@ -64,17 +64,31 @@ header .logo{
     list-style: none;
     font-size: 1.2rem;
 }
-
-.nav-bar ul a:hover{
-    color: var(--primary-red);
+.nav-bar ul a{
+    position: relative;
+    padding: 6px 0;
+}
+.nav-bar ul a::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    width: 0%;
+    height: 2px;
+    background-color: var(--primary-red);
+    transition: all 0.25s ease;
+    transform: translateX(-50%);
+}
+.nav-bar ul a:hover::after, .nav-bar ul a.active::after{
+    width: 100%;
+}
+.nav-bar ul a::after .active{
+    width: 100%;
 }
 .logo img{
     display: block;
     height: 70px;
     width: auto;
-}
-.nav-bar ul a{
-    transition: color 0.2s ease;
 }
 /* Side Bar */
 .side-bar{
@@ -117,18 +131,28 @@ header .logo{
     position: relative;
     justify-content: center;
 }
-.hero-section .hero-content h1{
-    font-size: 3rem;
-    color: var(--primary-red);
+.hero-content{
+    max-width: 620px;
 }
 .hero-section .hero-content .restaurant-name{
-    font-size: 4rem;
-    font-weight: bolder;
+    font-size: clamp(3rem,7vw,5.5rem);
+    margin-bottom: 1rem;
     color: var(--text-main);
+    line-height: 1rem;
 }
-.hero-section .hero-content h4{
-    font-size: 1.5rem;
-    color: var(--text-main);
+.hero-section .hero-content h2{
+    font-size: clamp(1.5rem,3vw,2.4rem);
+    color: var(--primary-red);
+    margin-bottom: 1rem;
+    font-weight: 400;
+    font-family: 'Anton', sans-serif;
+}
+.hero-section .hero-content .hero-description{
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    max-width: 540px;
+    margin-bottom: 2rem;
 }
  .hero-btn button{
     padding: 1rem 2rem;
@@ -149,10 +173,16 @@ header .logo{
     color: var(--text-main);
 
     left: 50%;
-    bottom: 1.2rem;
+    bottom: 0.8rem;
     transform : translateX(-50%);
-    color: var(--text-secondary);
-    font-size: 3rem;
+    font-size: 1.8rem;
+ }
+ .hero-section .scroll-down-arrow a{
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+ }
+ .hero-section .scroll-down-arrow a:hover{
+    color: rgba(255,255,255,1);
  }
 .hero-section .scroll-down-arrow i{
     display: inline-block;
@@ -160,7 +190,7 @@ header .logo{
 }
 @keyframes bounce{
   0%, 100% { transform: translateX(-50%) translateY(0); }
-  50%      { transform: translateX(-50%) translateY(10px); }
+  50%      { transform: translateX(-50%) translateY(6px); }
 }
  /* Gallery section */
  .gallery-section{
@@ -174,7 +204,7 @@ header .logo{
     align-items: center;
 
     position: relative;
-    scroll-margin-top: 50px;
+    scroll-margin-top: 5px;
  }
 
  .gallery-wrapper{
@@ -358,6 +388,9 @@ footer hr{
 footer .copy-right{
     text-align: center;
 }
+footer a:hover{
+    color: var(--text-main);
+}
 /* For mobile devices */
 /* Ipad and tablet */
 @media (max-width: 1024px){
@@ -393,6 +426,9 @@ footer .copy-right{
 }
 /* modern phones */
 @media (max-width: 768px){
+    header{
+        padding-right: 2rem;
+    }
     .side-bar{
         width: 100%;
     }
