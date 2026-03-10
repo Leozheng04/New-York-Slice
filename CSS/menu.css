@@ -26,3 +26,61 @@ body{
     font-size: 1.5rem;
     letter-spacing: 2px;
 }
+.menu-content{
+    padding: 3.5rem;
+}
+.menu-section{
+    margin-bottom: 1.2rem;
+}
+.menu-section h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+td{
+    padding: 4px 0;
+    vertical-align: text-top;
+}
+.item-name{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.item-price{
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: right;
+}
+.dots {
+    position: relative;
+    width: 50%;
+}
+
+.dots::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    border-bottom: 3px dotted #333;
+    transform: translateY(-50%);
+}
+/* For mobile devices */
+/* Ipad and tablet */
+@media (max-width: 1024px){
+    .menu-card{
+        width: 70%;
+        height: auto;
+    }
+    
+}
+/* modern phones */
+@media (max-width: 768px){
+    .menu-card{
+        width: 100%;
+        height: auto;
+    }
+    
+}
