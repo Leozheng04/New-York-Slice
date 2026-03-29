@@ -1,7 +1,7 @@
 [
     {
         "id": 1,
-        "name": "Regular Pizza",
+        "name": "Cheese Pizza",
         "price": 12.50,
         "image": "./images/MenuItem/Cheese_Pizza.webp"
     
