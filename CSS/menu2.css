@@ -80,7 +80,8 @@ body.showCart .cart-tab{
 }
 .item img{
     width: 100%;
-    height: 200px;
+    max-width: 180px;
+    height: auto;
     object-fit: contain;
 }
 .item h2{
@@ -128,9 +129,14 @@ body.showCart .cart-tab{
 .cart-tab .btn-wrapper{
     display: grid;
     grid-template-columns: repeat(2,1fr);
+    font-weight: 600;
+}
+.checkout {
+    grid-column: span 2;
 }
 .cart-tab button{
     cursor: pointer;
+    border: 1px solid var(--text-secondary);
 }
 .btn-wrapper button:hover{
     background-color: var(--text-secondary);
@@ -198,5 +204,8 @@ body.showCart .cart-tab{
     }
     .item h2{
         font-size: 1rem;
+    }
+    .item img{
+        max-width: 140px;
     }
 }

@@ -5,6 +5,7 @@ const listProductHtml = document.querySelector(".product-list");
 const cartListHtml = document.querySelector(".cart-list");
 const cartCounter = document.querySelector(".cart-icon span");
 const totalPriceHtml = document.querySelector(".total-price");
+const clearCartBtn = document.querySelector(".clear");
 
 let ListProduct = [];
 let cartList = JSON.parse(localStorage.getItem("cartList")) || [];
@@ -15,6 +16,10 @@ cartIcon.addEventListener("click", () =>{
 })
 closeBtn.addEventListener("click",()=>{
     body.classList.remove("showCart");
+})
+clearCartBtn.addEventListener("click", () =>{
+    cartList = [];
+    addCartToHtml();
 })
 const initApp = () =>{
     fetch("products.json")
