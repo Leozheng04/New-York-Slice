@@ -17,7 +17,7 @@
         </a>
         <nav class ="nav-bar">
             <ul class = "side-bar">
-                <li onclick = "hideSideBar()">
+                <li id = "hide-sidebar"onclick = "hideSideBar()">
                     <a href = "#" onclick="event.preventDefault()">
                     <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
                     </a>
@@ -40,7 +40,7 @@
                 </li>
                 <li class = "desktop-only"><a href = "index.html#about">About</a></li>
                 <li class = "desktop-only"><a href = "contact.html">Contact</a></li>
-                <li class = "mobile-only" onclick = "showSideBar()">
+                <li id = "show-sidebar" class = "mobile-only" onclick = "showSideBar()">
                     <a href = "#" onclick="event.preventDefault()" >
                         <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
                     </a>
@@ -93,4 +93,5 @@
         </div>
     </div>
 </body>
+
 </html>

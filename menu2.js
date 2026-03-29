@@ -6,6 +6,18 @@ const cartListHtml = document.querySelector(".cart-list");
 const cartCounter = document.querySelector(".cart-icon span");
 const totalPriceHtml = document.querySelector(".total-price");
 const clearCartBtn = document.querySelector(".clear");
+const sideBar = document.querySelector(".side-bar");
+const showlinks = document.querySelector("#show-sidebar");
+const hidlinks = document.querySelector("#hide-sidebar");
+
+showlinks.addEventListener("click", showSideBar);
+hidlinks.addEventListener("click", hideSideBar);
+function showSideBar(){
+    sideBar.style.display = "flex";
+}
+function hideSideBar(){
+    sideBar.style.display = "none";
+}
 
 let ListProduct = [];
 let cartList = JSON.parse(localStorage.getItem("cartList")) || [];
