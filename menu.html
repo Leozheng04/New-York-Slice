@@ -27,12 +27,20 @@
                 </li>
                 <li><a href = "index.html">Home</a></li>
                 <li><a href = "menu.html">Menu</a></li>
+                <li><a href = "menu2.html">Order</a></li>
                 <li><a href = "index.html#about">About</a></li>
                 <li><a href = "contact.html">Contact</a></li>
             </ul>
             <ul class="nav-links">
                 <li class = "desktop-only"><a href = "index.html">Home</a></li>
-                <li class = "desktop-only"><a href = "menu.html" class = "active">Menu</a></li>
+                <li class="desktop-only dropdown">
+                    <a href="menu.html" class = "active">Menu</a>
+                    <span class="arrow">▾</span>
+                    <ul class="dropdown-menu">
+                        <li><a href="menu.html">Physic Menu</a></li>
+                        <li><a href="menu2.html">Order Now</a></li>
+                    </ul>
+                </li>
                 <li class = "desktop-only"><a href = "index.html#about">About</a></li>
                 <li class = "desktop-only"><a href = "contact.html">Contact</a></li>
                 <li class = "mobile-only" onclick = "showSideBar()">
@@ -117,12 +125,12 @@
                         <td class="item-price">$9.25</td>
                     </tr>
                     <tr>
-                        <td class="item-name">SPAGHETTI W/GARLIC OIL</td>
+                        <td class="item-name">SPAGHETTI W/PARMESEN</td>
                         <td class="dots"></td>
                         <td class="item-price">$6.75</td>
                     </tr>
                     <tr>
-                        <td class="item-name">ZITI W/SHRIMP</td>
+                        <td class="item-name">SPAGHETTI W/SHRIMP</td>
                         <td class="dots"></td>
                         <td class="item-price">$12.50</td>
                     </tr>

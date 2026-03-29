@@ -4,20 +4,61 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
     <link rel="stylesheet" href="CSS/menu2.css">
+    <script src="menu2.js" defer></script>
     <title>Menu</title>
 </head>
-<body>
+<body class="">
+    <!-- Nav Bar -->
+    <header>
+        <a href="#" class="logo">
+            <img src="images/logo.png" alt="logo">
+        </a>
+        <nav class ="nav-bar">
+            <ul class = "side-bar">
+                <li onclick = "hideSideBar()">
+                    <a href = "#" onclick="event.preventDefault()">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
+                    </a>
+                </li>
+                <li><a href = "index.html">Home</a></li>
+                <li><a href = "menu.html">Menu</a></li>
+                <li><a href = "menu2.html">Order</a></li>
+                <li><a href = "index.html#about">About</a></li>
+                <li><a href = "contact.html">Contact</a></li>
+            </ul>
+            <ul class="nav-links">
+                <li class = "desktop-only"><a href = "index.html">Home</a></li>
+                <li class="desktop-only dropdown">
+                    <a href="menu.html" class = "active">Menu</a>
+                    <span class="arrow">▾</span>
+                    <ul class="dropdown-menu">
+                        <li><a href="menu.html">Physic Menu</a></li>
+                        <li><a href="menu2.html">Order Now</a></li>
+                    </ul>
+                </li>
+                <li class = "desktop-only"><a href = "index.html#about">About</a></li>
+                <li class = "desktop-only"><a href = "contact.html">Contact</a></li>
+                <li class = "mobile-only" onclick = "showSideBar()">
+                    <a href = "#" onclick="event.preventDefault()" >
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
     <div class="container">
-        <header>
+        <div class ="header">
             <div class="title">
-                MENU
+                ORDER NOW
+                <div class="order-divider"></div>
             </div>
             <div class="cart-icon">
                 <i class="fa-solid fa-cart-shopping"></i>
                 <span class ="item-count">0</span>
             </div>
-        </header>
+        </div>
         <div class="product-list">
             <div class="item">
                 <img src="./images/MenuItem/Cheese-Pizza.webp" alt="cheese pizza">
@@ -28,13 +69,26 @@
                 </button>
             </div>
             <div class="item">
-                <img src="./images/MenuItem/Pepperoni-Pizza.webp" alt="cheese pizza">
-                <h2>Pepperoni Pizza</h2>
+                <img src="./images/MenuItem/BBQ-Chicken-Pizza.png" alt="cheese pizza">
+                <h2>BBQ Chicken Pizza</h2>
                 <div class = "price">$12.50</div>
                 <button class = "addCart">
                     Add To Cart
                 </button>
             </div>
+        </div>
+    </div>
+    <div class="cart-tab">
+        <h1>Shopping Cart</h1>
+        <div class="cart-list">
+            
+        </div>
+        <div class = "total-price">
+            Total : $0.00
+        </div>
+        <div class="btn-wrapper">
+            <button class ="close">CLOSE</button>
+            <button class ="checkout">CHECKOUT</button>
         </div>
     </div>
 </body>

@@ -1,0 +1,75 @@
+[
+    {
+        "id": 1,
+        "name": "Regular Pizza",
+        "price": 12.50,
+        "image": "./images/MenuItem/Cheese_Pizza.webp"
+    
+    },
+    {
+        "id": 2,
+        "name": "Pepperoni Pizza",
+        "price": 14.50,
+        "image": "./images/MenuItem/Pepperoni_Pizza.webp"
+    },
+    {
+        "id": 3,
+        "name": "BBQ Chicken Pizza",
+        "price":15.00,
+        "image": "./images/MenuItem/BBQ_Chicken_Pizza.png"
+    },
+    {
+        "id": 4,
+        "name": "Soda",
+        "price":1.50,
+        "image": "./images/MenuItem/Soda.png"
+    },
+    {
+        "id": 5,
+        "name": "Lemonade",
+        "price":2.75,
+        "image": "./images/MenuItem/lemonade.png"
+    },
+    {
+        "id": 6,
+        "name": "Ice Tea",
+        "price":2.75,
+        "image": "./images/MenuItem/Ice_Tea.png"
+    },
+    {
+        "id": 7,
+        "name": "Chicken Cutlet",
+        "price":7.75,
+        "image": "./images/MenuItem/Chicken_Sandwich.png"
+    },
+    {
+        "id": 8,
+        "name": "Sausage Parmigiana",
+        "price":7.50,
+        "image": "./images/MenuItem/Sausage_Sandwich.png"
+    },
+    {
+        "id": 9,
+        "name": "Meatball Parmigiana",
+        "price":7.50,
+        "image": "./images/MenuItem/Meatball_Sandwich.png"
+    },
+    {
+        "id": 10,
+        "name": "Spaghetti W/Meatballs",
+        "price":7.50,
+        "image": "./images/MenuItem/Spaghetti_Meatballs.png"
+    },
+    {
+        "id": 11,
+        "name": "Spaghetti W/Parmensen",
+        "price":7.50,
+        "image": "./images/MenuItem/Spaghetti_Parmesen.png"
+    },
+    {
+        "id": 12,
+        "name": "Spaghetti W/Shrimp",
+        "price":7.50,
+        "image": "./images/MenuItem/Spaghetti_Shrimp.png"
+    }
+]

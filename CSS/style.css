@@ -87,6 +87,48 @@ header .logo{
     height: 70px;
     width: auto;
 }
+/* Dropdown container */
+.dropdown {
+    position: relative;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    background-color: #333;
+    min-width: 160px;
+    list-style: none;
+}
+
+/* Dropdown links */
+.dropdown-menu li a {
+    display: block;
+    padding: 10px;
+    color: var(--text-secondary);
+}
+
+/* Hover effect */
+.dropdown-menu li a:hover {
+    background-color: #555;
+}
+.dropdown-menu li a:hover:after{
+    bottom: 0;
+}
+
+/* Show dropdown */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Small arrow */
+.arrow {
+    margin-left: 5px;
+    color: var(--text-secondary);
+    transition: transform 0.3s ease;
+}
 /* Side Bar */
 .side-bar{
     position: fixed;
