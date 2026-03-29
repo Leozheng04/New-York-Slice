@@ -57,19 +57,19 @@
     {
         "id": 10,
         "name": "Spaghetti W/Meatballs",
-        "price":7.50,
+        "price":9.25,
         "image": "./images/MenuItem/Spaghetti_Meatballs.png"
     },
     {
         "id": 11,
         "name": "Spaghetti W/Parmensen",
-        "price":7.50,
+        "price":6.75,
         "image": "./images/MenuItem/Spaghetti_Parmesen.png"
     },
     {
         "id": 12,
         "name": "Spaghetti W/Shrimp",
-        "price":7.50,
+        "price":12.50,
         "image": "./images/MenuItem/Spaghetti_Shrimp.png"
     }
 ]
