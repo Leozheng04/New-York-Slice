@@ -1,4 +1,4 @@
-# New York Slice 🍕
+# New York Slice 
 I built New York Slice, a pizzeria website, using HTML, CSS, and JavaScript. Browse pizzas, pasta, sandwiches, and drinks, then use the Order Now page to put together an order and see the total.
 
 View the live site
